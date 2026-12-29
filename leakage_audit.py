@@ -6,7 +6,7 @@ A3 end-to-end: test labels are permuted, the models are retrained from scratch, 
 A4 no single raw feature is a near-copy of the label (max |Spearman rho| with the label on training nodes)."""
 import os, sys, numpy as np, torch
 from scipy import stats
-import data, common as C, lcfix, baselines as B
+import data, common as C, label_context as LCm, baselines as B
 os.environ.update(CACHE_TAG="_audit", LOG_DIR="audit_tmp/logs", SCORES_DIR="audit_tmp/scores")
 import recospec as RS
 L = ["# Data-leakage audit\n"]
@@ -26,9 +26,9 @@ for ds in DSS:
 
 L.append("\n## A2 Label context invariant to validation/test labels\n")
 for ds in DSS:
-    D = data.load(ds, 0); a = lcfix.label_context(D); D2 = dict(D); y = D["y"].copy()
+    D = data.load(ds, 0); a = LCm.label_context(D); D2 = dict(D); y = D["y"].copy()
     ho = np.concatenate([D["va"], D["te"]]); y[ho] = np.random.RandomState(1).permutation(y[ho]); D2["y"] = y
-    b = lcfix.label_context(D2); L.append(f"- {ds}: max |difference| after permuting {len(ho)} held-out labels = {np.abs(a - b).max():.1e}")
+    b = LCm.label_context(D2); L.append(f"- {ds}: max |difference| after permuting {len(ho)} held-out labels = {np.abs(a - b).max():.1e}")
     assert np.abs(a - b).max() == 0
 
 ds_list = sys.argv[1].split(",") if len(sys.argv) > 1 else ["reddit"]

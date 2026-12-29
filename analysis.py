@@ -1,5 +1,5 @@
-"""Post-hoc analysis of the frozen v3 runs (no training of the compared models; reads results/, scores_v3/, logs_v3/).
-Produces everything the KBS manuscript and the reviewer package need:
+"""Analysis of the reported runs (no training; reads results/, scores_v3/, logs_v3/).
+Produces all tables and statistics of the paper:
   T1  main table (mean +/- std, 5 seeds) + average rank          -> paper/table_main_{ds}.csv, paper/TABLES.md
   T2  significance: paired one-sided t-test, Wilcoxon signed-rank, Holm correction (ReCoSpec-GAD vs each baseline)
   T3  Friedman test + Nemenyi critical-difference diagram over the 20 (data set, seed) blocks
@@ -42,7 +42,7 @@ def holm(p):
 
 
 # ---------- T1 / T2 ----------
-md = ["# Final results (v3, reproducible runs)\n"]
+md = ["# Results (5 seeds per data set)\n"]
 R = {ds: results(ds) for ds in DSS}
 sig_rows = []
 for ds in DSS:

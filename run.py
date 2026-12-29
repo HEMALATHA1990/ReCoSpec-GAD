@@ -1,7 +1,7 @@
 import sys, os, time, numpy as np, pandas as pd, torch
 import data, common as C, baselines as B
 def run(ds, models, seeds, out):
-    """final protocol runs: scores of every model saved for re-scoring and significance tests."""
+    """Train and evaluate the baselines; the scores of every run are saved for re-scoring and significance tests."""
     done = set()
     if os.path.exists(out): d = pd.read_csv(out); done = set(zip(d.model, d.seed))
     for sd in seeds:
@@ -12,10 +12,10 @@ def run(ds, models, seeds, out):
             if m == "XGB-Graph": s = B.xgb_graph(D, sd); ep = 0
             else:
                 cls, ex = (B.REF[m], None) if m in B.REF else B.JOURNAL[m]
-                torch.manual_seed(sd); np.random.seed(sd); net = cls(D["Xt"].shape[1]);  # seed BEFORE init (reproducibility fix)
+                torch.manual_seed(sd); np.random.seed(sd); net = cls(D["Xt"].shape[1]);  # seed before initialisation
                 extra = (lambda mod, DD, o, ex=ex: getattr(mod, ex)(DD, o)) if ex else None
                 lr = 0.001 if m == "FD-GNN" else 0.01
-                if m == "GAT" and os.environ.get("GAT_LR"): lr = float(os.environ["GAT_LR"])   # validation-selected lr (Elliptic only, see PROTOCOL)
+                if m == "GAT" and os.environ.get("GAT_LR"): lr = float(os.environ["GAT_LR"])   # validation-selected lr (Elliptic only, see PROTOCOL.md)
                 LD = os.environ.get("LOG_DIR", "logs"); os.makedirs(f"{LD}/{ds}", exist_ok=True); C.LOG = f"{LD}/{ds}/{m}_seed{sd}.csv"
                 s, ep = C.fit_nn(net, D, sd, lr=lr, extra_loss=extra)
                 C.LOG = None

@@ -22,7 +22,7 @@ For the checks that were run before submission, see `VERIFICATION.md`.
 | `paper/manuscript_figures/` | Figs. 1-8 exactly as in the manuscript (PDF, SVG, 600-dpi PNG) |
 | `official/` | the authors' official CAGNN code (verbatim) and a runner for the implementation cross-check |
 | `supplementary/` | CAGNN cross-check results and GAT learning-rate selection on Elliptic |
-| `PROTOCOL.md` | pre-registered protocol and a dated log of every decision, bug and fix |
+| `PROTOCOL.md` | evaluation protocol and record of every decision that affected the results |
 
 Data-set keys: `elliptic_t` (Elliptic, temporal split), `reddit`, `tolokers`, `questions`.
 
@@ -66,12 +66,11 @@ GAT_LR=0.005 python3 run.py elliptic_t GAT 0-4 my_gat_elliptic.csv
 ```
 
 ## 5. Reproduce everything
-`lane.sh` runs the full protocol: 4 data sets x 5 seeds x 13 methods. It is resumable and skips rows that already
-exist in `results/`. To re-run from scratch:
+`run_all.sh` runs the full protocol: 4 data sets x 5 seeds x 13 methods, one job after another. It is resumable and
+skips rows that already exist in `results/`. To re-run from scratch:
 ```
 mv results results_supplied; mkdir results
-LANE=1 bash lane.sh & LANE=2 bash lane.sh &      # two lanes; about 10 h on 2 CPU cores
-bash gat_lr.sh && python3 gat_select.py          # GAT learning-rate selection on Elliptic
+bash run_all.sh                                  # all runs, then GAT learning-rate selection on Elliptic (15-20 h, 2 CPU cores)
 python3 analysis.py                              # all tables, tests and per-run CSVs -> paper/
 python3 paper_figures.py                         # Figs. 3-8 -> paper/manuscript_figures_regenerated/
 python3 fig1_architecture.py; python3 fig2_leakage_controls.py   # Figs. 1-2 (diagrams)
@@ -79,7 +78,7 @@ python3 final_audit.py                           # re-scores every run from its 
 python3 leakage_audit.py reddit                  # data-leakage audit
 bash official/run_all.sh                         # official CAGNN code under the same protocol
 ```
-`analysis.py`, `paper_figures.py` and `final_audit.py` can also be run directly on the supplied results, without
+analysis.py`, `paper_figures.py` and `final_audit.py` can also be run directly on the supplied results, without
 retraining anything.
 
 Figs. 1 and 2 are drawn by their own scripts; Figs. 3-8 by `paper_figures.py`:
@@ -122,12 +121,13 @@ Thresholds never use test labels.
 | convert_elliptic.py, prepare_reddit.py | convert the original downloads to `.npz` |
 | common.py | preprocessing, full-batch training loop (per-epoch log), metrics, validation-selected thresholds |
 | baselines.py | MLP, GCN, GraphSAGE, GAT, CAGNN, DHGR, NFGNN, SCSE-GFD, FD-GNN, NLGNN, SNGNN, XGB-Graph |
-| proposed.py | multi-band gated GNN (MBGate), ranking loss, rank normalisation |
-| lcfix.py | leak-free training-label context |
-| dev4.py, dev5.py, dev7.py | helpers used by recospec.py: score context, out-of-fold tree training with inner early stopping |
+| proposed.py | multi-band gated GNN (MBGate), ranking loss, neighbourhood features, rank normalisation |
+| label_context.py | leak-free training-label context (Eq. 5) |
+| tree_stage.py | out-of-fold tree scoring with inner early stopping and the score context (Eqs. 2-4) |
 | recospec.py | ReCoSpec-GAD (also writes the component scores used in the ablation) |
 | run.py | runs the baselines |
-| lane.sh, lane2.sh, lane3.sh, gat_lr.sh, gat_select.py | job queues and GAT learning-rate selection used for the reported runs |
+| run_all.sh | runs the full protocol |
+| gat_lr.sh, gat_select.py | GAT learning-rate selection on Elliptic |
 | analysis.py | tables, significance tests, Friedman/Nemenyi, ablation, sensitivity, efficiency, confusion matrices |
 | paper_figures.py | manuscript Figs. 3-8 from the result files |
 | fig1_architecture.py, fig2_leakage_controls.py | manuscript Figs. 1 and 2 (diagrams) |

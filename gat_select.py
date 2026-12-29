@@ -1,6 +1,6 @@
-"""Apply the pre-registered rule (PROTOCOL.md, 2026-12-25 23:15): GAT on Elliptic uses the lr in {0.01, 0.005, 0.001}
-with the highest mean VALIDATION AUPRC over 5 seeds. If it is not 0.01, the chosen runs replace the lr = 0.01 rows,
-logs and scores in the canonical v3 locations; the lr = 0.01 runs are moved to archive_gat_lr0.01/."""
+"""GAT on Elliptic: select the lr in {0.01, 0.005, 0.001} with the highest mean VALIDATION AUPRC over 5 seeds
+(rule in PROTOCOL.md). If it is not 0.01, the selected runs replace the lr = 0.01 rows, logs and scores;
+the lr = 0.01 runs are kept in archive_gat_lr0.01/."""
 import os, shutil, pandas as pd
 ds = "elliptic_t"; H = f"results/v3_{ds}_heavy.csv"
 base = pd.read_csv(H); g01 = base[base.model == "GAT"].assign(lr=0.01)

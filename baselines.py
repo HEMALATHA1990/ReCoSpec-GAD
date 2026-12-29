@@ -1,4 +1,5 @@
-"""Reference models + 7 journal baselines (re-implemented from the papers; adaptations documented in baselines.md).
+"""Baselines: MLP, GCN, GraphSAGE, GAT, XGB-Graph and 7 journal methods, re-implemented from the original papers
+(adaptations are described in Section 5.2 of the paper).
 All operate on a single-relation graph; multi-relation components reduce to one relation."""
 import numpy as np, scipy.sparse as sp, torch, torch.nn as nn, torch.nn.functional as F, torch.utils.checkpoint
 import common as C
@@ -8,7 +9,7 @@ def mlp(i, h, o, p=0.2):
     return nn.Sequential(nn.Linear(i, h), nn.ReLU(), nn.Dropout(p), nn.Linear(h, o))
 
 
-# ------------------------------------------------------------------ reference rows
+# ------------------------------------------------------------------ general-purpose baselines
 class MLP(nn.Module):
     def __init__(s, d, h=64): super().__init__(); s.f = nn.Sequential(nn.Linear(d, h), nn.ReLU(), nn.Dropout(.2), nn.Linear(h, h), nn.ReLU(), nn.Linear(h, 2))
     def forward(s, D): return s.f(D["Xt"])
@@ -59,7 +60,7 @@ def xgb_graph(D, seed):
     return m.predict_proba(F_)[:, 1]
 
 
-# ------------------------------------------------------------------ 1. FD-GNN (BDMA 2026)
+# ------------------------------------------------------------------ FD-GNN (BDMA 2026)
 class FDGNN(nn.Module):
     """feature amplification; decomposition into natural (top-k dims) and neighbourhood parts with prototype and
     neighbour-consistency constraints; difference + neighbour aggregation; concatenation of layer outputs."""
@@ -86,7 +87,7 @@ class FDGNN(nn.Module):
         return 0.1 * torch.exp((Lnat + Lsur).clamp(max=5))
 
 
-# ------------------------------------------------------------------ 3. SCSE-GFD (Symmetry 2025)
+# ------------------------------------------------------------------ SCSE-GFD (Symmetry 2025)
 class SCSE(nn.Module):
     """adaptive polynomial spectral filter (learnable theta_k on the normalised Laplacian), input skip connections in
     every layer and at the output, relation-aware edge scorer trained with an auxiliary edge loss (gamma = 0.5)."""
@@ -110,7 +111,7 @@ class SCSE(nn.Module):
         return 0.5 * F.binary_cross_entropy_with_logits(sc, tgt)
 
 
-# ------------------------------------------------------------------ 5. CAGNN (TNNLS 2023)
+# ------------------------------------------------------------------ CAGNN (TNNLS 2024)
 class CAGNN(nn.Module):
     """conv-agnostic framework: each node's representation is decoupled into a discriminative part (MLP) and an
     aggregation part (GNN); a learned node-wise gate (neighbour effect) mixes them."""
@@ -119,7 +120,7 @@ class CAGNN(nn.Module):
         a, b = F.relu(s.dis(D["Xt"])), s.agg(D); g = torch.sigmoid(s.g(torch.cat([a, b], 1))); return s.o(g * a + (1 - g) * b)
 
 
-# ------------------------------------------------------------------ 6. NFGNN (TPAMI 2023)
+# ------------------------------------------------------------------ NFGNN (TPAMI 2024)
 class NFGNN(nn.Module):
     """node-oriented spectral filtering: polynomial filter with node-specific coefficients generated from each node's
     representation (generalised from a global filter to a node-wise one)."""
@@ -130,7 +131,7 @@ class NFGNN(nn.Module):
         return s.o(F.dropout(acc, .2, s.training))
 
 
-# ------------------------------------------------------------------ 7. DHGR (TKDE 2024)
+# ------------------------------------------------------------------ DHGR (TKDE 2024)
 class DHGR(nn.Module):
     """graph rewiring for heterophily: edges are added between nodes with similar (feature + neighbour-label-distribution)
     profiles and the most dissimilar existing edges are removed; a GCN runs on the rewired graph."""
@@ -148,7 +149,7 @@ class DHGR(nn.Module):
         D2 = dict(D); D2["Asym"] = D["A_dhgr"]; return s.g(D2)
 
 
-# ------------------------------------------------------------------ 8. Non-local GNN (TPAMI 2022)
+# ------------------------------------------------------------------ NLGNN (TPAMI 2022)
 class NLGNN(nn.Module):
     """non-local aggregation: a local encoder (MLP) gives node embeddings, an attention score sorts all nodes into a
     1-D sequence, and a 1-D convolution over the sorted sequence aggregates distant but similar nodes."""
@@ -159,7 +160,7 @@ class NLGNN(nn.Module):
         return s.o(F.dropout(torch.cat([z, back], 1), .2, s.training))
 
 
-# ------------------------------------------------------------------ 9. SNGNN (Information Sciences 2023)
+# ------------------------------------------------------------------ SNGNN (Information Sciences 2023)
 class SNGNN(nn.Module):
     """similarity-navigated aggregation: neighbours from the input graph and from a feature-similarity (kNN) graph,
     each weighted by learned similarity, aggregated in separate channels and combined."""
