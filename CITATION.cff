@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "ReCoSpec-GAD: Leakage-free score-context refinement and multi-band spectral fusion for graph fraud detection"
+authors:
+  - name: "Hemalatha S"
+    affiliation: "Department of Computer Science and Design, Kongu Engineering College, Perundurai, Erode, Tamil Nadu, India"
+  - name: "Thangarajan R"
+    affiliation: "Department of Computer Science and Design, Kongu Engineering College, Perundurai, Erode, Tamil Nadu, India"
+license: MIT
