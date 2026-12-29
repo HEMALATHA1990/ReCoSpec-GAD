@@ -1,0 +1,9 @@
+dataset,implementation,AUROC,AUPRC,RecK,F1macro,Gmean,GmeanOwn
+Elliptic,CAGNN (official code),89.59 ± 0.51,56.36 ± 3.56,55.86 ± 1.62,76.72 ± 1.33,70.24 ± 2.01,74.59 ± 0.75
+Elliptic,CAGNN (our re-implementation),89.47 ± 0.53,55.51 ± 8.79,58.86 ± 2.52,77.85 ± 1.58,73.09 ± 3.35,77.99 ± 0.84
+Reddit,CAGNN (official code),68.75 ± 1.41,7.25 ± 0.58,8.98 ± 2.61,53.19 ± 1.80,35.03 ± 12.53,62.63 ± 1.54
+Reddit,CAGNN (our re-implementation),67.10 ± 2.86,7.34 ± 0.72,11.16 ± 2.24,53.17 ± 1.88,26.64 ± 6.68,61.99 ± 1.23
+Tolokers,CAGNN (official code),80.96 ± 0.55,49.39 ± 1.73,48.67 ± 0.90,67.65 ± 0.85,68.55 ± 1.95,72.92 ± 0.82
+Tolokers,CAGNN (our re-implementation),83.55 ± 0.53,56.01 ± 1.59,55.79 ± 1.49,71.63 ± 0.93,71.27 ± 1.51,75.03 ± 0.98
+Questions,CAGNN (official code),75.04 ± 1.54,21.46 ± 0.70,22.98 ± 0.22,60.76 ± 0.71,44.70 ± 5.10,67.45 ± 1.08
+Questions,CAGNN (our re-implementation),72.66 ± 1.51,19.61 ± 2.40,24.14 ± 2.50,61.12 ± 0.84,44.08 ± 1.94,67.00 ± 1.12
