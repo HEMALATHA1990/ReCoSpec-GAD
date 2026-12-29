@@ -1,0 +1,722 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="395.123136pt" height="231.826375pt" viewBox="0 0 395.123136 231.826375" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-26T19:05:53.279024</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 231.826375 
+L 395.123136 231.826375 
+L 395.123136 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 46.001273 93.669632 
+L 126.332702 93.669632 
+L 126.332702 13.338203 
+L 46.001273 13.338203 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p14b2a901bc)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAN8AAADfCAYAAAB2+QYsAAACqklEQVR4Xu3VwQmDQBBAUbUvK0g/uaYRexC8e0wTIS2kBj2kBA8f4b0CZoeBz47vz+8YuKVl/95yb/4mh4CG+CAiPoiIDyLig4j4ICI+iIgPIuKDiPggIj6IiA8i4oOI+CAiPoiIDyLig4j4ICI+iIgPIuKDiPggIj6IiA8i4oOI+CAiPoiIDyLig4j4ICI+iIgPIuKDiPggIj6IiA8i4oOI+CAiPoiIDyLig4j4ICI+iIgPIuKDiPggIj6IiA8i4oOI+CAiPoiIDyLig4j4ICI+iIgPIuKDiPggIj6IiA8i4oOI+CAiPoiIDyLig4j4ICI+iIgPIuKDiPggIj6IiA8i4oOI+CAiPoiIDyLig4j4ICI+iIgPIuKDiPggIj6IiA8i4oOI+CAiPoiIDyLig4j4ICI+iIgPIuKDiPggIj6IiA8i4oOI+CAiPoiIDyLig4j4ICI+iIgPIuKDiPggIj6IiA8i4oOI+CAyzs/1iN7mou31uDiBkp8PIuKDiPggIj6IiA8i4oOI+CAiPoiIDyLig4j4ICI+iIgPIuKDiPggIj6IiA8i4oOI+CAiPoiIDyLig4j4ICI+iIgPIuKDiPggIj6IiA8i4oOI+CAiPoiIDyLig4j4ICI+iIgPIuKDiPggIj6IiA8i4oOI+CAiPoiIDyLig4j4ICI+iIgPIuKDiPggIj6IiA8i4oOI+CAiPoiIDyLig4j4ICI+iIgPIuKDiPggIj6IiA8i4oOI+CAiPoiIDyLig4j4ICI+iIgPIuKDiPggIj6IiA8i4oOI+CAiPoiIDyLig4j4ICI+iIgPIuKDiPggIj6IiA8i4oOI+CAiPoiIDyLig4j4ICI+iIgPIuKDiPggIj6IiA8i4oOI+CAiPoiIDyLig4j4ICI+iIgPIuKDiPggcgJWewtaFQsFpgAAAABJRU5ErkJggg==" id="imagefa35439bcd" transform="scale(1 -1) translate(0 -80.28)" x="46.08" y="-13.306375" width="80.28" height="80.28"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 7px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle" x="66.084131" y="102.026975" transform="rotate(-0 66.084131 102.026975)">Normal</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 7px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle" x="106.249845" y="102.026975" transform="rotate(-0 106.249845 102.026975)">Fraud</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <path d="M 86.166988 93.669632 
+L 86.166988 13.338203 
+" clip-path="url(#p14b2a901bc)" style="fill: none; stroke: #ffffff; stroke-width: 2.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4"/>
+    </g>
+    <g id="text_3">
+     <text style="font-size: 7px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle" x="86.166988" y="112.395061" transform="rotate(-0 86.166988 112.395061)">Predicted class</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_5"/>
+     <g id="text_4">
+      <text style="font-size: 7px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: end" x="42.501273" y="35.849732" transform="rotate(-0 42.501273 35.849732)">Normal</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_6"/>
+     <g id="text_5">
+      <text style="font-size: 7px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: end" x="42.501273" y="76.015446" transform="rotate(-0 42.501273 76.015446)">Fraud</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_7">
+      <path d="M 46.001273 53.503917 
+L 126.332702 53.503917 
+" clip-path="url(#p14b2a901bc)" style="fill: none; stroke: #ffffff; stroke-width: 2.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8"/>
+    </g>
+    <g id="text_6">
+     <text style="font-weight: 700; font-size: 7.4px; font-family: 'Times New Roman', 'Liberation Serif', serif" transform="translate(7.125498 79.194636) rotate(-90)">ReCoSpec-GAD</text>
+     <text style="font-weight: 700; font-size: 7.4px; font-family: 'Times New Roman', 'Liberation Serif', serif" transform="translate(14.966752 69.365355) rotate(-90)">True class</text>
+    </g>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #ffffff" x="66.084131" y="30.986963" transform="rotate(-0 66.084131 30.986963)">97.6%</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 6.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #ffffff" x="66.084131" y="43.833396" transform="rotate(-0 66.084131 43.833396)">n = 76,068</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #14283c" x="106.249845" y="30.986963" transform="rotate(-0 106.249845 30.986963)">2.4%</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 6.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #14283c" x="106.249845" y="43.833396" transform="rotate(-0 106.249845 43.833396)">n = 1,867</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #14283c" x="66.084131" y="71.152677" transform="rotate(-0 66.084131 71.152677)">27.6%</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 6.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #14283c" x="66.084131" y="83.999111" transform="rotate(-0 66.084131 83.999111)">n = 1,493</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #ffffff" x="106.249845" y="71.152677" transform="rotate(-0 106.249845 71.152677)">72.4%</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 6.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #ffffff" x="106.249845" y="83.999111" transform="rotate(-0 106.249845 83.999111)">n = 3,922</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle" x="86.166988" y="7.338203" transform="rotate(-0 86.166988 7.338203)">Elliptic</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_3">
+    <path d="M 135.118085 93.669632 
+L 215.449513 93.669632 
+L 215.449513 13.338203 
+L 135.118085 13.338203 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#pee6abe53e3)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAN8AAADfCAYAAAB2+QYsAAACqklEQVR4Xu3VwQnCQBBAURXBo9f0YSneUk6ONmVDkoMNJE0sfELeK2B2GPjs9f35bhcOa5lfh9397G5nPwBUxAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAeR+2/9R08zwvR8jBhDwM8HEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQ2QGunwhk+qr19QAAAABJRU5ErkJggg==" id="imagec0f07d0fb4" transform="scale(1 -1) translate(0 -80.28)" x="135" y="-13.306375" width="80.28" height="80.28"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_4">
+     <g id="line2d_9"/>
+     <g id="text_16">
+      <text style="font-size: 7px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle" x="155.200942" y="102.026975" transform="rotate(-0 155.200942 102.026975)">Normal</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_10"/>
+     <g id="text_17">
+      <text style="font-size: 7px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle" x="195.366656" y="102.026975" transform="rotate(-0 195.366656 102.026975)">Fraud</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_11">
+      <path d="M 175.283799 93.669632 
+L 175.283799 13.338203 
+" clip-path="url(#pee6abe53e3)" style="fill: none; stroke: #ffffff; stroke-width: 2.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12"/>
+    </g>
+    <g id="text_18">
+     <text style="font-size: 7px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle" x="175.283799" y="112.395061" transform="rotate(-0 175.283799 112.395061)">Predicted class</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_4">
+     <g id="line2d_13"/>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_14"/>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_15">
+      <path d="M 135.118085 53.503917 
+L 215.449513 53.503917 
+" clip-path="url(#pee6abe53e3)" style="fill: none; stroke: #ffffff; stroke-width: 2.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16"/>
+    </g>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #ffffff" x="155.200942" y="30.986963" transform="rotate(-0 155.200942 30.986963)">95.7%</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 6.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #ffffff" x="155.200942" y="43.833396" transform="rotate(-0 155.200942 43.833396)">n = 20,329</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #14283c" x="195.366656" y="30.986963" transform="rotate(-0 195.366656 30.986963)">4.3%</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 6.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #14283c" x="195.366656" y="43.833396" transform="rotate(-0 195.366656 43.833396)">n = 911</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #ffffff" x="155.200942" y="71.152677" transform="rotate(-0 155.200942 71.152677)">82.3%</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 6.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #ffffff" x="155.200942" y="83.999111" transform="rotate(-0 155.200942 83.999111)">n = 605</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #14283c" x="195.366656" y="71.152677" transform="rotate(-0 195.366656 71.152677)">17.7%</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 6.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #14283c" x="195.366656" y="83.999111" transform="rotate(-0 195.366656 83.999111)">n = 130</text>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle" x="175.283799" y="7.338203" transform="rotate(-0 175.283799 7.338203)">Reddit</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_4">
+    <path d="M 224.234896 93.669632 
+L 304.566325 93.669632 
+L 304.566325 13.338203 
+L 224.234896 13.338203 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p248bc1492c)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAN8AAADfCAYAAAB2+QYsAAACqUlEQVR4Xu3VwQnCQBBAURWrsh/7yTltSK5pwYP2EEgT8WAJOXwW3itgdhj47PX13o4LQ1q/+5B783dzCGiIDyLig4j4ICI+iIgPIuKDiPggIj6IiA8i4oOI+CAiPoiIDyLig4j4ICI+iIgPIuKDiPggIj6IiA8i4oOI+CAiPoiIDyLig4j4ICI+iIgPIuKDiPggIj6IiA8i4oOI+CAiPoiIDyLig4j4ICI+iIgPIuKDiPggIj6IiA8i4oOI+CAiPoiIDyLig4j4ICI+iIgPIuKDiPggIj6IiA8i4oOI+CAiPoiIDyLig4j4ICI+iIgPIuKDiPggIj6IiA8i4oOI+CAiPoiIDyLig4j4ICI+iIgPIuKDiPggIj6IiA8i4oOI+CAiPoiIDyLig4j4ICI+iIgPIuKDiPggIj6IiA8i4oOI+CAiPoiIDyLig4j4ICI+iIgPIuKDiPggIj6IiA8i4oOI+CAiPoiIDyL3eflET3PW9HycHUHIzwcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBD5Aa3BCvVZpkS0AAAAAElFTkSuQmCC" id="image666883d3cb" transform="scale(1 -1) translate(0 -80.28)" x="224.28" y="-13.306375" width="80.28" height="80.28"/>
+   </g>
+   <g id="matplotlib.axis_5">
+    <g id="xtick_7">
+     <g id="line2d_17"/>
+     <g id="text_28">
+      <text style="font-size: 7px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle" x="244.317753" y="102.026975" transform="rotate(-0 244.317753 102.026975)">Normal</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_18"/>
+     <g id="text_29">
+      <text style="font-size: 7px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle" x="284.483468" y="102.026975" transform="rotate(-0 284.483468 102.026975)">Fraud</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_19">
+      <path d="M 264.40061 93.669632 
+L 264.40061 13.338203 
+" clip-path="url(#p248bc1492c)" style="fill: none; stroke: #ffffff; stroke-width: 2.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_20"/>
+    </g>
+    <g id="text_30">
+     <text style="font-size: 7px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle" x="264.40061" y="112.395061" transform="rotate(-0 264.40061 112.395061)">Predicted class</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_6">
+    <g id="ytick_7">
+     <g id="line2d_21"/>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_22"/>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_23">
+      <path d="M 224.234896 53.503917 
+L 304.566325 53.503917 
+" clip-path="url(#p248bc1492c)" style="fill: none; stroke: #ffffff; stroke-width: 2.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_24"/>
+    </g>
+   </g>
+   <g id="text_31">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #ffffff" x="244.317753" y="30.986963" transform="rotate(-0 244.317753 30.986963)">86.5%</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 6.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #ffffff" x="244.317753" y="43.833396" transform="rotate(-0 244.317753 43.833396)">n = 15,895</text>
+   </g>
+   <g id="text_33">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #14283c" x="284.483468" y="30.986963" transform="rotate(-0 284.483468 30.986963)">13.5%</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 6.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #14283c" x="284.483468" y="43.833396" transform="rotate(-0 284.483468 43.833396)">n = 2,490</text>
+   </g>
+   <g id="text_35">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #14283c" x="244.317753" y="71.152677" transform="rotate(-0 244.317753 71.152677)">36.7%</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 6.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #14283c" x="244.317753" y="83.999111" transform="rotate(-0 244.317753 83.999111)">n = 1,885</text>
+   </g>
+   <g id="text_37">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #ffffff" x="284.483468" y="71.152677" transform="rotate(-0 284.483468 71.152677)">63.3%</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 6.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #ffffff" x="284.483468" y="83.999111" transform="rotate(-0 284.483468 83.999111)">n = 3,250</text>
+   </g>
+   <g id="text_39">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle" x="264.40061" y="7.338203" transform="rotate(-0 264.40061 7.338203)">Tolokers</text>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="patch_5">
+    <path d="M 313.351707 93.669632 
+L 393.683136 93.669632 
+L 393.683136 13.338203 
+L 313.351707 13.338203 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p5aacfba0ed)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAOAAAADfCAYAAADvAd+ZAAACqUlEQVR4Xu3VsQ3CQBAAwTciI6cBYhdD6EJch4uiEyQiF2GKcLCyNFPA/emk1U/L9jkGl7W+58vuzhg3R4COACEkQAgJEEIChJAAISRACAkQQgKEkAAhJEAICRBCAoSQACEkQAgJEEIChJAAISRACAkQQgKEkAAhJEAICRBCAoSQACEkQAgJEEIChJAAISRACAkQQgKEkAAhJEAICRBCAoSQACEkQAgJEEIChJAAISRACAkQQgKEkAAhJEAICRBCAoSQACEkQAgJEEIChJAAISRACAkQQgKEkAAhJEAICRBCAoSQACEkQAgJEEIChJAAISRACAkQQgKEkAAhJEAICRBCAoSQACEkQAgJEEIChJAAISRACAkQQgKEkAAhJEAICRBCAoSQACEkQAgJEEIChJAAISRACAkQQgKEkAAhJEAICRBCAoSQACEkQAgJEEIChJAAISRACAkQQgKEkAAhJEAICRBCAoSQACF0//728HnOej0fZ0cQ8gNCSIAQEiCEBAghAUJIgBASIIQECCEBQkiAEBIghAQIIQFCSIAQEiCEBAghAUJIgBASIIQECCEBQkiAEBIghAQIIQFCSIAQEiCEBAghAUJIgBASIIQECCEBQkiAEBIghAQIIQFCSIAQEiCEBAghAUJIgBASIIQECCEBQkiAEBIghAQIIQFCSIAQEiCEBAghAUJIgBASIIQECCEBQkiAEBIghAQIIQFCSIAQEiCEBAghAUJIgBASIIQECCEBQkiAEBIghAQIIQFCSIAQEiCEBAghAUJIgBASIIQECCEBQkiAEBIghAQIIQFCSIAQEiCEBAghAUJIgBASIIQECCEBQkiAEBIghAQIIQFCSIAQEiCEBAghAUJIgBASIIQECCEBQkiAEBIghAQIIQFCSIAQEiCE/vIOCFMHJxtMAAAAAElFTkSuQmCC" id="imageb29fba7170" transform="scale(1 -1) translate(0 -80.28)" x="313.2" y="-13.306375" width="80.64" height="80.28"/>
+   </g>
+   <g id="matplotlib.axis_7">
+    <g id="xtick_10">
+     <g id="line2d_25"/>
+     <g id="text_40">
+      <text style="font-size: 7px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle" x="333.434565" y="102.026975" transform="rotate(-0 333.434565 102.026975)">Normal</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_26"/>
+     <g id="text_41">
+      <text style="font-size: 7px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle" x="373.600279" y="102.026975" transform="rotate(-0 373.600279 102.026975)">Fraud</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_27">
+      <path d="M 353.517422 93.669632 
+L 353.517422 13.338203 
+" clip-path="url(#p5aacfba0ed)" style="fill: none; stroke: #ffffff; stroke-width: 2.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_28"/>
+    </g>
+    <g id="text_42">
+     <text style="font-size: 7px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle" x="353.517422" y="112.395061" transform="rotate(-0 353.517422 112.395061)">Predicted class</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_8">
+    <g id="ytick_10">
+     <g id="line2d_29"/>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_30"/>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_31">
+      <path d="M 313.351707 53.503917 
+L 393.683136 53.503917 
+" clip-path="url(#p5aacfba0ed)" style="fill: none; stroke: #ffffff; stroke-width: 2.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_32"/>
+    </g>
+   </g>
+   <g id="text_43">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #ffffff" x="333.434565" y="30.986963" transform="rotate(-0 333.434565 30.986963)">98.6%</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 6.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #ffffff" x="333.434565" y="43.833396" transform="rotate(-0 333.434565 43.833396)">n = 93,553</text>
+   </g>
+   <g id="text_45">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #14283c" x="373.600279" y="30.986963" transform="rotate(-0 373.600279 30.986963)">1.4%</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 6.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #14283c" x="373.600279" y="43.833396" transform="rotate(-0 373.600279 43.833396)">n = 1,372</text>
+   </g>
+   <g id="text_47">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #ffffff" x="333.434565" y="71.152677" transform="rotate(-0 333.434565 71.152677)">77.7%</text>
+   </g>
+   <g id="text_48">
+    <text style="font-size: 6.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #ffffff" x="333.434565" y="83.999111" transform="rotate(-0 333.434565 83.999111)">n = 2,270</text>
+   </g>
+   <g id="text_49">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #14283c" x="373.600279" y="71.152677" transform="rotate(-0 373.600279 71.152677)">22.3%</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 6.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #14283c" x="373.600279" y="83.999111" transform="rotate(-0 373.600279 83.999111)">n = 650</text>
+   </g>
+   <g id="text_51">
+    <text style="font-weight: 700; font-size: 8.5px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle" x="353.517422" y="7.338203" transform="rotate(-0 353.517422 7.338203)">Questions</text>
+   </g>
+  </g>
+  <g id="axes_5">
+   <g id="patch_6">
+    <path d="M 46.001273 210.150203 
+L 126.332702 210.150203 
+L 126.332702 129.818775 
+L 46.001273 129.818775 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p70c7ed421f)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAN8AAADfCAYAAAB2+QYsAAACqElEQVR4Xu3VsQ2DQBAAQdtydzRFJVRBA66AFggdEjozASV8sEKaKeD+dNLqn8tn/z+4pe/xu+XeXF4OAQ3xQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EHkv6xY9zah1nkZHEPLzQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EDkBIcELboEJYIwAAAAASUVORK5CYII=" id="image9217fc94bc" transform="scale(1 -1) translate(0 -80.28)" x="46.08" y="-129.946375" width="80.28" height="80.28"/>
+   </g>
+   <g id="matplotlib.axis_9">
+    <g id="xtick_13">
+     <g id="line2d_33"/>
+     <g id="text_52">
+      <text style="font-size: 7px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle" x="66.084131" y="218.507547" transform="rotate(-0 66.084131 218.507547)">Normal</text>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_34"/>
+     <g id="text_53">
+      <text style="font-size: 7px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle" x="106.249845" y="218.507547" transform="rotate(-0 106.249845 218.507547)">Fraud</text>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_35">
+      <path d="M 86.166988 210.150203 
+L 86.166988 129.818775 
+" clip-path="url(#p70c7ed421f)" style="fill: none; stroke: #ffffff; stroke-width: 2.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_36"/>
+    </g>
+    <g id="text_54">
+     <text style="font-size: 7px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle" x="86.166988" y="228.875633" transform="rotate(-0 86.166988 228.875633)">Predicted class</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_10">
+    <g id="ytick_13">
+     <g id="line2d_37"/>
+     <g id="text_55">
+      <text style="font-size: 7px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: end" x="42.501273" y="152.330304" transform="rotate(-0 42.501273 152.330304)">Normal</text>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_38"/>
+     <g id="text_56">
+      <text style="font-size: 7px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: end" x="42.501273" y="192.496018" transform="rotate(-0 42.501273 192.496018)">Fraud</text>
+     </g>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_39">
+      <path d="M 46.001273 169.984489 
+L 126.332702 169.984489 
+" clip-path="url(#p70c7ed421f)" style="fill: none; stroke: #ffffff; stroke-width: 2.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_40"/>
+    </g>
+    <g id="text_57">
+     <text style="font-size: 7.4px; font-family: 'Times New Roman', 'Liberation Serif', serif" transform="translate(7.125498 183.140879) rotate(-90)">CAGNN</text>
+     <text style="font-size: 7.4px; font-family: 'Times New Roman', 'Liberation Serif', serif" transform="translate(14.966752 184.95677) rotate(-90)">True class</text>
+    </g>
+   </g>
+   <g id="text_58">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #ffffff" x="66.084131" y="147.467534" transform="rotate(-0 66.084131 147.467534)">97.7%</text>
+   </g>
+   <g id="text_59">
+    <text style="font-size: 6.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #ffffff" x="66.084131" y="160.313968" transform="rotate(-0 66.084131 160.313968)">n = 76,138</text>
+   </g>
+   <g id="text_60">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #14283c" x="106.249845" y="147.467534" transform="rotate(-0 106.249845 147.467534)">2.3%</text>
+   </g>
+   <g id="text_61">
+    <text style="font-size: 6.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #14283c" x="106.249845" y="160.313968" transform="rotate(-0 106.249845 160.313968)">n = 1,797</text>
+   </g>
+   <g id="text_62">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #14283c" x="66.084131" y="187.633248" transform="rotate(-0 66.084131 187.633248)">45.2%</text>
+   </g>
+   <g id="text_63">
+    <text style="font-size: 6.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #14283c" x="66.084131" y="200.479682" transform="rotate(-0 66.084131 200.479682)">n = 2,447</text>
+   </g>
+   <g id="text_64">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #14283c" x="106.249845" y="187.633248" transform="rotate(-0 106.249845 187.633248)">54.8%</text>
+   </g>
+   <g id="text_65">
+    <text style="font-size: 6.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #14283c" x="106.249845" y="200.479682" transform="rotate(-0 106.249845 200.479682)">n = 2,968</text>
+   </g>
+  </g>
+  <g id="axes_6">
+   <g id="patch_7">
+    <path d="M 135.118085 210.150203 
+L 215.449513 210.150203 
+L 215.449513 129.818775 
+L 135.118085 129.818775 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p96f75f319e)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAN8AAADfCAYAAAB2+QYsAAACpklEQVR4Xu3V2wnCQBBAUV8IqUs7ym+6sQWLM/iRNLFwCTmngNlh4LLX9/LdLhzWZ34ddvezu539AFARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEB5HHb/1HTzPC9LyPGEPAzwcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFkB1eLCIr6AdPwAAAAAElFTkSuQmCC" id="imageff99473402" transform="scale(1 -1) translate(0 -80.28)" x="135" y="-129.946375" width="80.28" height="80.28"/>
+   </g>
+   <g id="matplotlib.axis_11">
+    <g id="xtick_16">
+     <g id="line2d_41"/>
+     <g id="text_66">
+      <text style="font-size: 7px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle" x="155.200942" y="218.507547" transform="rotate(-0 155.200942 218.507547)">Normal</text>
+     </g>
+    </g>
+    <g id="xtick_17">
+     <g id="line2d_42"/>
+     <g id="text_67">
+      <text style="font-size: 7px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle" x="195.366656" y="218.507547" transform="rotate(-0 195.366656 218.507547)">Fraud</text>
+     </g>
+    </g>
+    <g id="xtick_18">
+     <g id="line2d_43">
+      <path d="M 175.283799 210.150203 
+L 175.283799 129.818775 
+" clip-path="url(#p96f75f319e)" style="fill: none; stroke: #ffffff; stroke-width: 2.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_44"/>
+    </g>
+    <g id="text_68">
+     <text style="font-size: 7px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle" x="175.283799" y="228.875633" transform="rotate(-0 175.283799 228.875633)">Predicted class</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_12">
+    <g id="ytick_16">
+     <g id="line2d_45"/>
+    </g>
+    <g id="ytick_17">
+     <g id="line2d_46"/>
+    </g>
+    <g id="ytick_18">
+     <g id="line2d_47">
+      <path d="M 135.118085 169.984489 
+L 215.449513 169.984489 
+" clip-path="url(#p96f75f319e)" style="fill: none; stroke: #ffffff; stroke-width: 2.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_48"/>
+    </g>
+   </g>
+   <g id="text_69">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #ffffff" x="155.200942" y="147.467534" transform="rotate(-0 155.200942 147.467534)">97.9%</text>
+   </g>
+   <g id="text_70">
+    <text style="font-size: 6.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #ffffff" x="155.200942" y="160.313968" transform="rotate(-0 155.200942 160.313968)">n = 20,804</text>
+   </g>
+   <g id="text_71">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #14283c" x="195.366656" y="147.467534" transform="rotate(-0 195.366656 147.467534)">2.1%</text>
+   </g>
+   <g id="text_72">
+    <text style="font-size: 6.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #14283c" x="195.366656" y="160.313968" transform="rotate(-0 195.366656 160.313968)">n = 436</text>
+   </g>
+   <g id="text_73">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #ffffff" x="155.200942" y="187.633248" transform="rotate(-0 155.200942 187.633248)">92.4%</text>
+   </g>
+   <g id="text_74">
+    <text style="font-size: 6.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #ffffff" x="155.200942" y="200.479682" transform="rotate(-0 155.200942 200.479682)">n = 679</text>
+   </g>
+   <g id="text_75">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #14283c" x="195.366656" y="187.633248" transform="rotate(-0 195.366656 187.633248)">7.6%</text>
+   </g>
+   <g id="text_76">
+    <text style="font-size: 6.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #14283c" x="195.366656" y="200.479682" transform="rotate(-0 195.366656 200.479682)">n = 56</text>
+   </g>
+  </g>
+  <g id="axes_7">
+   <g id="patch_8">
+    <path d="M 224.234896 210.150203 
+L 304.566325 210.150203 
+L 304.566325 129.818775 
+L 224.234896 129.818775 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p7adf7ba37c)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAN8AAADfCAYAAAB2+QYsAAACqUlEQVR4Xu3VQQ3CQBBAUSCYQg96aqPBRO8VwIEzdVAD5YCEHn42eU/A7GSSn72+1u24MKT3dx9yb/5uDgEN8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBARH0TEBxHxQUR8EBEfRMQHEfFBRHwQER9ExAcR8UFEfBC5z8snepqzpufj7AhCfj6IiA8i4oOI+CAiPoiIDyLig4j4ICI+iIgPIuKDiPggIj6IiA8i4oOI+CAiPoiIDyLig4j4ICI+iIgPIuKDiPggIj6IiA8i4oOI+CAiPoiIDyLig4j4ICI+iIgPIuKDiPggIj6IiA8i4oOI+CAiPoiIDyLig4j4ICI+iIgPIuKDiPggIj6IiA8i4oOI+CAiPoiIDyLig4j4ICI+iIgPIuKDiPggIj6IiA8i4oOI+CAiPoiIDyLig4j4ICI+iIgPIuKDiPggIj6IiA8i4oOI+CAiPoiIDyLig4j4ICI+iIgPIuKDiPggIj6IiA8i4oOI+CAiPoiIDyLig4j4ICI+iIgPIuKDiPggIj6IiA8i4oOI+CAiPoiIDyLig4j4ICI+iIgPIuKDiPggIj6IiA8iP25DCx7ynUotAAAAAElFTkSuQmCC" id="imagef3f48c9bbd" transform="scale(1 -1) translate(0 -80.28)" x="224.28" y="-129.946375" width="80.28" height="80.28"/>
+   </g>
+   <g id="matplotlib.axis_13">
+    <g id="xtick_19">
+     <g id="line2d_49"/>
+     <g id="text_77">
+      <text style="font-size: 7px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle" x="244.317753" y="218.507547" transform="rotate(-0 244.317753 218.507547)">Normal</text>
+     </g>
+    </g>
+    <g id="xtick_20">
+     <g id="line2d_50"/>
+     <g id="text_78">
+      <text style="font-size: 7px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle" x="284.483468" y="218.507547" transform="rotate(-0 284.483468 218.507547)">Fraud</text>
+     </g>
+    </g>
+    <g id="xtick_21">
+     <g id="line2d_51">
+      <path d="M 264.40061 210.150203 
+L 264.40061 129.818775 
+" clip-path="url(#p7adf7ba37c)" style="fill: none; stroke: #ffffff; stroke-width: 2.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_52"/>
+    </g>
+    <g id="text_79">
+     <text style="font-size: 7px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle" x="264.40061" y="228.875633" transform="rotate(-0 264.40061 228.875633)">Predicted class</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_14">
+    <g id="ytick_19">
+     <g id="line2d_53"/>
+    </g>
+    <g id="ytick_20">
+     <g id="line2d_54"/>
+    </g>
+    <g id="ytick_21">
+     <g id="line2d_55">
+      <path d="M 224.234896 169.984489 
+L 304.566325 169.984489 
+" clip-path="url(#p7adf7ba37c)" style="fill: none; stroke: #ffffff; stroke-width: 2.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_56"/>
+    </g>
+   </g>
+   <g id="text_80">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #ffffff" x="244.317753" y="147.467534" transform="rotate(-0 244.317753 147.467534)">85.7%</text>
+   </g>
+   <g id="text_81">
+    <text style="font-size: 6.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #ffffff" x="244.317753" y="160.313968" transform="rotate(-0 244.317753 160.313968)">n = 15,748</text>
+   </g>
+   <g id="text_82">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #14283c" x="284.483468" y="147.467534" transform="rotate(-0 284.483468 147.467534)">14.3%</text>
+   </g>
+   <g id="text_83">
+    <text style="font-size: 6.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #14283c" x="284.483468" y="160.313968" transform="rotate(-0 284.483468 160.313968)">n = 2,637</text>
+   </g>
+   <g id="text_84">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #14283c" x="244.317753" y="187.633248" transform="rotate(-0 244.317753 187.633248)">40.7%</text>
+   </g>
+   <g id="text_85">
+    <text style="font-size: 6.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #14283c" x="244.317753" y="200.479682" transform="rotate(-0 244.317753 200.479682)">n = 2,088</text>
+   </g>
+   <g id="text_86">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #14283c" x="284.483468" y="187.633248" transform="rotate(-0 284.483468 187.633248)">59.3%</text>
+   </g>
+   <g id="text_87">
+    <text style="font-size: 6.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #14283c" x="284.483468" y="200.479682" transform="rotate(-0 284.483468 200.479682)">n = 3,047</text>
+   </g>
+  </g>
+  <g id="axes_8">
+   <g id="patch_9">
+    <path d="M 313.351707 210.150203 
+L 393.683136 210.150203 
+L 393.683136 129.818775 
+L 313.351707 129.818775 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p5974a0bd13)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAOAAAADfCAYAAADvAd+ZAAACqElEQVR4Xu3VwQmDQBBA0TXk5Dn3tGA1VpMSbMpiArmkBi3Cw0d4r4DZYeCz07rtx+C2Puty290Z4+EI0BEghAQIIQFCSIAQEiCEBAghAUJIgBASIIQECCEBQkiAEBIghAQIIQFCSIAQEiCEBAghAUJIgBASIIQECCEBQkiAEBIghAQIIQFCSIAQEiCEBAghAUJIgBASIIQECCEBQkiAEBIghAQIIQFCSIAQEiCEBAghAUJIgBASIIQECCEBQkiAEBIghAQIIQFCSIAQEiCEBAghAUJIgBASIIQECCEBQkiAEBIghAQIIQFCSIAQEiCEBAghAUJIgBASIIQECCEBQkiAEBIghAQIIQFCSIAQEiCEBAghAUJIgBASIIQECCEBQkiAEBIghAQIIQFCSIAQEiCEBAghAUJIgBASIIQECCEBQkiAEBIghAQIIQFCSIAQEiCEBAghAUJIgBASIIQECCEBQkiAEBIghAQIoef39w+f56r3a746gpAfEEIChJAAISRACAkQQgKEkAAhJEAICRBCAoSQACEkQAgJEEIChJAAISRACAkQQgKEkAAhJEAICRBCAoSQACEkQAgJEEIChJAAISRACAkQQgKEkAAhJEAICRBCAoSQACEkQAgJEEIChJAAISRACAkQQgKEkAAhJEAICRBCAoSQACEkQAgJEEIChJAAISRACAkQQgKEkAAhJEAICRBCAoSQACEkQAgJEEIChJAAISRACAkQQgKEkAAhJEAICRBCAoSQACEkQAgJEEIChJAAISRACAkQQgKEkAAhJEAICRBCAoSQACEkQAgJEEIChJAAISRACAkQQgKEkAAhJEAICRBCAoSQACEkQAgJEEIChJAAISRACAkQQgKEkAAhJEAICRBCAoSQACEkQAgJEEIChNAJYFIIW8dRo54AAAAASUVORK5CYII=" id="imagede0b4d44a3" transform="scale(1 -1) translate(0 -80.28)" x="313.2" y="-129.946375" width="80.64" height="80.28"/>
+   </g>
+   <g id="matplotlib.axis_15">
+    <g id="xtick_22">
+     <g id="line2d_57"/>
+     <g id="text_88">
+      <text style="font-size: 7px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle" x="333.434565" y="218.507547" transform="rotate(-0 333.434565 218.507547)">Normal</text>
+     </g>
+    </g>
+    <g id="xtick_23">
+     <g id="line2d_58"/>
+     <g id="text_89">
+      <text style="font-size: 7px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle" x="373.600279" y="218.507547" transform="rotate(-0 373.600279 218.507547)">Fraud</text>
+     </g>
+    </g>
+    <g id="xtick_24">
+     <g id="line2d_59">
+      <path d="M 353.517422 210.150203 
+L 353.517422 129.818775 
+" clip-path="url(#p5974a0bd13)" style="fill: none; stroke: #ffffff; stroke-width: 2.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_60"/>
+    </g>
+    <g id="text_90">
+     <text style="font-size: 7px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle" x="353.517422" y="228.875633" transform="rotate(-0 353.517422 228.875633)">Predicted class</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_16">
+    <g id="ytick_22">
+     <g id="line2d_61"/>
+    </g>
+    <g id="ytick_23">
+     <g id="line2d_62"/>
+    </g>
+    <g id="ytick_24">
+     <g id="line2d_63">
+      <path d="M 313.351707 169.984489 
+L 393.683136 169.984489 
+" clip-path="url(#p5974a0bd13)" style="fill: none; stroke: #ffffff; stroke-width: 2.5; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_64"/>
+    </g>
+   </g>
+   <g id="text_91">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #ffffff" x="333.434565" y="147.467534" transform="rotate(-0 333.434565 147.467534)">98.7%</text>
+   </g>
+   <g id="text_92">
+    <text style="font-size: 6.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #ffffff" x="333.434565" y="160.313968" transform="rotate(-0 333.434565 160.313968)">n = 93,647</text>
+   </g>
+   <g id="text_93">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #14283c" x="373.600279" y="147.467534" transform="rotate(-0 373.600279 147.467534)">1.3%</text>
+   </g>
+   <g id="text_94">
+    <text style="font-size: 6.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #14283c" x="373.600279" y="160.313968" transform="rotate(-0 373.600279 160.313968)">n = 1,278</text>
+   </g>
+   <g id="text_95">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #ffffff" x="333.434565" y="187.633248" transform="rotate(-0 333.434565 187.633248)">80.3%</text>
+   </g>
+   <g id="text_96">
+    <text style="font-size: 6.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #ffffff" x="333.434565" y="200.479682" transform="rotate(-0 333.434565 200.479682)">n = 2,344</text>
+   </g>
+   <g id="text_97">
+    <text style="font-weight: 700; font-size: 8.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #14283c" x="373.600279" y="187.633248" transform="rotate(-0 373.600279 187.633248)">19.7%</text>
+   </g>
+   <g id="text_98">
+    <text style="font-size: 6.6px; font-family: 'Times New Roman', 'Liberation Serif', serif; text-anchor: middle; fill: #14283c" x="373.600279" y="200.479682" transform="rotate(-0 373.600279 200.479682)">n = 576</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p14b2a901bc">
+   <rect x="46.001273" y="13.338203" width="80.331429" height="80.331429"/>
+  </clipPath>
+  <clipPath id="pee6abe53e3">
+   <rect x="135.118085" y="13.338203" width="80.331429" height="80.331429"/>
+  </clipPath>
+  <clipPath id="p248bc1492c">
+   <rect x="224.234896" y="13.338203" width="80.331429" height="80.331429"/>
+  </clipPath>
+  <clipPath id="p5aacfba0ed">
+   <rect x="313.351707" y="13.338203" width="80.331429" height="80.331429"/>
+  </clipPath>
+  <clipPath id="p70c7ed421f">
+   <rect x="46.001273" y="129.818775" width="80.331429" height="80.331429"/>
+  </clipPath>
+  <clipPath id="p96f75f319e">
+   <rect x="135.118085" y="129.818775" width="80.331429" height="80.331429"/>
+  </clipPath>
+  <clipPath id="p7adf7ba37c">
+   <rect x="224.234896" y="129.818775" width="80.331429" height="80.331429"/>
+  </clipPath>
+  <clipPath id="p5974a0bd13">
+   <rect x="313.351707" y="129.818775" width="80.331429" height="80.331429"/>
+  </clipPath>
+ </defs>
+</svg>
