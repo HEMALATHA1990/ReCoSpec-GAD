@@ -73,7 +73,8 @@ mv results results_supplied; mkdir results
 LANE=1 bash lane.sh & LANE=2 bash lane.sh &      # two lanes; about 10 h on 2 CPU cores
 bash gat_lr.sh && python3 gat_select.py          # GAT learning-rate selection on Elliptic
 python3 analysis.py                              # all tables, tests and per-run CSVs -> paper/
-python3 paper_figures.py                         # Figs. 1-8 -> paper/manuscript_figures_regenerated/
+python3 paper_figures.py                         # Figs. 3-8 -> paper/manuscript_figures_regenerated/
+python3 fig1_architecture.py; python3 fig2_leakage_controls.py   # Figs. 1-2 (diagrams)
 python3 final_audit.py                           # re-scores every run from its saved scores
 python3 leakage_audit.py reddit                  # data-leakage audit
 bash official/run_all.sh                         # official CAGNN code under the same protocol
@@ -81,12 +82,12 @@ bash official/run_all.sh                         # official CAGNN code under the
 `analysis.py`, `paper_figures.py` and `final_audit.py` can also be run directly on the supplied results, without
 retraining anything.
 
-Output names of `paper_figures.py` and the manuscript figure numbers:
+Figs. 1 and 2 are drawn by their own scripts; Figs. 3-8 by `paper_figures.py`:
 
 | Manuscript | Script output |
 |---|---|
-| Fig. 1 | fig1_architecture |
-| Fig. 2 | fig2_leakage_free_training |
+| Fig. 1 | `python3 fig1_architecture.py` (writes paper/manuscript_figures/Fig1.*) |
+| Fig. 2 | `python3 fig2_leakage_controls.py` (writes paper/manuscript_figures/Fig2.*) |
 | Fig. 3 | fig3_cd_diagrams |
 | Fig. 4 | fig7_ablation |
 | Fig. 5 | fig6_sensitivity |
@@ -128,7 +129,8 @@ Thresholds never use test labels.
 | run.py | runs the baselines |
 | lane.sh, lane2.sh, lane3.sh, gat_lr.sh, gat_select.py | job queues and GAT learning-rate selection used for the reported runs |
 | analysis.py | tables, significance tests, Friedman/Nemenyi, ablation, sensitivity, efficiency, confusion matrices |
-| paper_figures.py | manuscript Figs. 1-8 from the result files |
+| paper_figures.py | manuscript Figs. 3-8 from the result files |
+| fig1_architecture.py, fig2_leakage_controls.py | manuscript Figs. 1 and 2 (diagrams) |
 | final_audit.py, leakage_audit.py | audits |
 
 ## 9. Hardware and determinism
